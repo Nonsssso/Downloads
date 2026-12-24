@@ -1,0 +1,17 @@
+{
+ "version": "2.0",
+ "build": 12,
+ "shell": 1,
+ "page": "https://github.com/Nonsssso/Downloads",
+ "code": {
+  "file": "code-3e71be93eef4.bin",
+  "sha256": "3e71be93eef4d8bdde8d2bf0e4139a7e10e314aaf19f01dad216e1c2754b3073",
+  "size": 252229
+ },
+ "assets": {
+  "tree": "b6cc7be3e8470c797d4e223d4c43191c9cec80778f3a1f1b96a6d54d38b4fb15",
+  "file": "assets-e6f110b9f576.bin",
+  "sha256": "e6f110b9f5764cda7214c897b155bc7f701b430827c43ba8ce5920ad3b0375c9",
+  "size": 27149294
+ }
+}
