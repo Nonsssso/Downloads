@@ -16,6 +16,14 @@ A little 3D character who lives on your Windows 10 or 11 desktop.
 
 If Windows shows "Windows protected your PC", click **More info**, then **Run anyway**.
 
+## Darph for Android
+
+The same little 3D friend, living on your phone's screen. Android 9 or newer.
+
+**[Download Darph.apk](https://github.com/Nonsssso/Downloads/raw/darph-android/Darph.apk)** on your phone and open it. If Android asks, let your browser install apps. Darph tells you when there's a new version.
+
+[What he does, and help with installing](https://github.com/Nonsssso/Downloads/blob/darph-android/README.md)
+
 ## Chizzy Download Manager (CDM)
 
 Fast downloads you can pause, schedule and pick up again, for Windows 10 and 11 (64-bit).
